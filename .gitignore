@@ -1,0 +1,6 @@
+.env
+sourcecode/application/cache/*
+!sourcecode/application/cache/.gitignore
+sourcecode/application/logs/*
+!sourcecode/application/logs/.gitignore
+*.zip

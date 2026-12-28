@@ -1,0 +1,10 @@
+# Dùng khi chạy trên hosting Apache.
+Options -Indexes
+RewriteEngine On
+RewriteBase /
+RewriteRule ^(?:application|modules|system)\b - [R=404,L]
+RewriteRule (?:^|/)\. - [R=404,L]
+RewriteRule ^(?:assets|uploads|cms|media)/.*\.(?:php\d*|phtml|phar)$ - [NC,R=404,L]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+RewriteRule ^ index.php [L,QSA]

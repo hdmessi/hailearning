@@ -1,0 +1,8 @@
+/* Màu nhận diện H.A.I Learning cho trang quản trị. */
+:root {
+    --admin-primary: #ad3f32;
+    --admin-gold: #153888;
+    --admin-light: #f8e9e6;
+    --admin-cream: #fbfaf9;
+    --admin-ink: #0c1830;
+}

@@ -1,0 +1,2 @@
+<?php defined('SYSPATH') or die('No direct script access.'); ?>
+<div class="form-check legal-consent-check"><input class="form-check-input" type="checkbox" id="<?= $id ?>" required=""><label class="form-check-label" for="<?= $id ?>">Tôi đã đọc và đồng ý với <a href="/legal#dieu-khoan" target="_blank" rel="noopener noreferrer">Điều khoản sử dụng</a> và <a href="/legal#bao-mat" target="_blank" rel="noopener noreferrer">Chính sách bảo mật</a> của HAI Learning.</label></div>

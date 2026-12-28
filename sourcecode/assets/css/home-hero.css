@@ -1,0 +1,36 @@
+/* Ảnh trình chiếu trang chủ (giữ nguyên từ website cũ). */
+.home-hero-shell.jsx-deab94a7f342639b{width:auto;padding:0!important}
+.home-hero-title.jsx-deab94a7f342639b{letter-spacing:-.04em;font-size:max(2.6rem,min(4.8vw,4.4rem));line-height:1.02}
+.home-hero-mobile-img.jsx-deab94a7f342639b{display:none}
+.home-hero-description.jsx-deab94a7f342639b{font-size:max(1rem,min(1.2vw,1.125rem));line-height:1.55}
+.home-hero-buttons.jsx-deab94a7f342639b a,.home-hero-buttons.jsx-deab94a7f342639b button{min-width:fit-content}
+@media (width<=1199px){.home-hero-shell.jsx-deab94a7f342639b{min-height:max(240px,min(46vw,560px))!important;max-height:560px!important;margin:0 24px!important}
+.home-hero-frame.jsx-deab94a7f342639b,.home-hero-stage.jsx-deab94a7f342639b,.home-hero-content-wrap.jsx-deab94a7f342639b{min-height:max(240px,min(46vw,560px))!important;max-height:560px!important}
+.home-hero-content.jsx-deab94a7f342639b{width:min(48%,420px)!important;max-width:420px!important}
+.home-hero-title.jsx-deab94a7f342639b{font-size:max(2.2rem,min(5.1vw,3.8rem))}
+}
+@media (width<=991px){.home-hero-shell.jsx-deab94a7f342639b{border-radius:20px!important;height:auto!important;min-height:0!important;max-height:none!important;margin:0 16px!important}
+.home-hero-frame.jsx-deab94a7f342639b,.home-hero-stage.jsx-deab94a7f342639b{height:auto!important;min-height:0!important;max-height:none!important}
+.home-hero-shell.jsx-deab94a7f342639b:not(.home-hero-shell--has-overlay) .home-hero-slide.is-active.jsx-deab94a7f342639b{position:relative!important;transform:none!important}
+.home-hero-shell.jsx-deab94a7f342639b:not(.home-hero-shell--has-overlay) .home-hero-mobile-img.jsx-deab94a7f342639b{width:100%;height:auto;display:block}
+.home-hero-shell.jsx-deab94a7f342639b:not(.home-hero-shell--has-overlay) .home-hero-media.jsx-deab94a7f342639b{display:none!important}
+.home-hero-shell--has-overlay.jsx-deab94a7f342639b .home-hero-content-wrap.jsx-deab94a7f342639b{background:linear-gradient(#10131f1f 0%,#10131f52 45%,#10131fb8 100%);align-items:flex-end!important;height:auto!important;min-height:max(300px,min(65vw,440px))!important;max-height:none!important;padding:32px 22px 36px!important;position:relative!important}
+.home-hero-content.jsx-deab94a7f342639b{width:min(100%,560px)!important;min-width:0!important;max-width:100%!important;padding:0!important}
+.home-hero-title.jsx-deab94a7f342639b{max-width:11ch;font-size:max(2rem,min(7.5vw,3.6rem))}
+.home-hero-description.jsx-deab94a7f342639b{font-size:.98rem;max-width:38ch!important}
+.home-hero-nav.jsx-deab94a7f342639b{width:46px!important;height:46px!important}
+}
+@media (width<=767px){.home-hero-shell.jsx-deab94a7f342639b{border-radius:16px!important;margin:0 12px!important}
+.home-hero-shell--has-overlay.jsx-deab94a7f342639b .home-hero-content-wrap.jsx-deab94a7f342639b{min-height:max(280px,min(78vw,380px))!important;padding:28px 16px 48px!important}
+.home-hero-content.jsx-deab94a7f342639b{width:100%!important}
+.home-hero-title.jsx-deab94a7f342639b{max-width:14ch;font-size:max(1.35rem,min(6vw,2.2rem));margin-bottom:8px!important}
+.home-hero-description.jsx-deab94a7f342639b{font-size:.85rem;line-height:1.4;max-width:34ch!important;margin-bottom:12px!important}
+.home-hero-buttons.jsx-deab94a7f342639b{gap:8px!important}
+.home-hero-buttons.jsx-deab94a7f342639b a,.home-hero-buttons.jsx-deab94a7f342639b button{justify-content:center;width:auto;padding-left:16px;padding-right:16px}
+.home-hero-nav.jsx-deab94a7f342639b{width:32px!important;height:32px!important;font-size:12px!important;top:auto!important;bottom:10px!important;transform:none!important}
+.home-hero-nav-prev.jsx-deab94a7f342639b{left:auto!important;right:48px!important}
+.home-hero-nav-next.jsx-deab94a7f342639b{right:10px!important}
+.home-hero-dots.jsx-deab94a7f342639b{gap:6px!important;bottom:16px!important;left:12px!important;transform:none!important}
+.home-hero-dot.jsx-deab94a7f342639b{height:7px!important}
+}
+

@@ -1,0 +1,6 @@
+*
+!docker/
+!docker/php/
+!docker/php/local.ini
+!docker/php/local-pool.conf
+!docker/php/start.sh
