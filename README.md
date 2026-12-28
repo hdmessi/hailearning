@@ -19,7 +19,38 @@ docker compose exec php php index.php --task=admin:create --username=admin --ema
 - Website: http://localhost:2610
 - Quản trị: http://localhost:2610/admin/auth/login
 
-Quên mật khẩu thì chạy lại lệnh tạo tài khoản với cùng `--username`, mật khẩu sẽ được đặt lại.
+### Quên mật khẩu quản trị
+
+1. Mở Docker Desktop, chờ báo đang chạy.
+2. Mở terminal ở thư mục chứa `compose.yaml`. Trên Windows: mở thư mục đó trong File Explorer, gõ `powershell` vào thanh địa chỉ rồi Enter.
+3. Bật website nếu chưa chạy:
+
+   ```bash
+   docker compose up -d
+   ```
+
+4. Chạy lệnh đặt lại, thay `admin` bằng tên đăng nhập của bạn (không cần `--email`):
+
+   ```bash
+   docker compose exec php php index.php --task=admin:create --username=admin
+   ```
+
+5. Khi hiện `Mật khẩu (8-72 ký tự, không hiện khi gõ):`, gõ mật khẩu mới rồi Enter. Màn hình không hiện gì trong lúc gõ là bình thường.
+6. Thấy `Đã đặt lại mật khẩu cho "admin".` là xong. Đăng nhập lại tại http://localhost:2610/admin/auth/login
+
+Lệnh này giữ nguyên quyền của tài khoản, mở lại nếu tài khoản đang bị khoá (kể cả khoá 15 phút do nhập sai quá 5 lần) và đăng xuất tài khoản đó khỏi mọi thiết bị.
+
+Trên hosting có SSH (không dùng Docker), vào thư mục `sourcecode/` rồi chạy:
+
+```bash
+php index.php --task=admin:create --username=admin
+```
+
+Nếu lệnh báo `Cần --email= hợp lệ` nghĩa là chưa có tài khoản tên đó, hãy kiểm tra lại tên đăng nhập. Không nhớ tên thì xem danh sách:
+
+```bash
+docker compose exec db sh -c 'MYSQL_PWD=$MYSQL_PASSWORD mysql -u$MYSQL_USER $MYSQL_DATABASE -e "SELECT username, email FROM users"'
+```
 
 ## Đưa lên hosting
 
