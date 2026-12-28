@@ -16,8 +16,8 @@ Lần đầu mất vài phút, dữ liệu mẫu được nạp tự động. T�
 docker compose exec php php index.php --task=admin:create --username=admin --email=ban@example.com
 ```
 
-- Website: http://localhost:2610
-- Quản trị: http://localhost:2610/admin/auth/login
+- Website: http://localhost:2612
+- Quản trị: http://localhost:2612/admin/auth/login
 
 ### Quên mật khẩu quản trị
 
@@ -36,7 +36,7 @@ docker compose exec php php index.php --task=admin:create --username=admin --ema
    ```
 
 5. Khi hiện `Mật khẩu (8-72 ký tự, không hiện khi gõ):`, gõ mật khẩu mới rồi Enter. Màn hình không hiện gì trong lúc gõ là bình thường.
-6. Thấy `Đã đặt lại mật khẩu cho "admin".` là xong. Đăng nhập lại tại http://localhost:2610/admin/auth/login
+6. Thấy `Đã đặt lại mật khẩu cho "admin".` là xong. Đăng nhập lại tại http://localhost:2612/admin/auth/login
 
 Lệnh này giữ nguyên quyền của tài khoản, mở lại nếu tài khoản đang bị khoá (kể cả khoá 15 phút do nhập sai quá 5 lần) và đăng xuất tài khoản đó khỏi mọi thiết bị.
 

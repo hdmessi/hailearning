@@ -3,7 +3,7 @@ services:
   php:
     build: .
     ports:
-      - "127.0.0.1:2610:2610"
+      - "127.0.0.1:2612:2612"
     environment:
       TZ: Asia/Ho_Chi_Minh
       DB_HOST: db
@@ -12,7 +12,7 @@ services:
       DB_PASSWORD: ${DB_PASSWORD:-hailearning_local}
       # Giá trị mặc định chỉ để chạy thử trên máy cá nhân; máy chủ thật phải đặt trong .env.
       APP_COOKIE_SALT: ${APP_COOKIE_SALT:-local-only-change-me}
-      APP_URL: ${APP_URL:-http://localhost:2610}
+      APP_URL: ${APP_URL:-http://localhost:2612}
     volumes:
       - ./sourcecode:/var/www/html
       - cache:/var/www/html/application/cache
